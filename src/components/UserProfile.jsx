@@ -9,7 +9,7 @@ export default function UserProfile({ user }) {
 
       <div className="location-info">
         <h3>Location</h3>
-        <p>City: {user.address.city}</p>
+        <p>City: {user.address?.city ?? 'Not available'}</p>
       </div>
     </div>
   );
